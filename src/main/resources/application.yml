@@ -1,0 +1,16 @@
+server:
+  port: 9091
+
+spring:
+  profiles:
+    active: dev
+  application:
+    name: RESTAURANT-SERVICE
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        #  FIXED: Indented exactly 8 spaces (2 spaces further in from hibernate:)
+        dialect: org.hibernate.dialect.MySQLDialect
